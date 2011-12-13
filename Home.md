@@ -1,1 +1,1 @@
-Welcome to the simppl wiki.
+Welcome to the simppl wiki. See ipc2 for a fully C++ implemented message oriented middleware that does not need any code generators in order to provide high-level interfaces.
