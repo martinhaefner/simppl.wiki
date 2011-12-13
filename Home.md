@@ -1,1 +1,1 @@
-Welcome to the simppl wiki!
+Welcome to the simppl wiki.
