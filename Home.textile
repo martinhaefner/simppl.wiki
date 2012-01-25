@@ -1,1 +1,4 @@
-Welcome to the simppl wiki. See [[ipc2]] for a fully C++ implemented message oriented middleware that does not need any code generators in order to provide high-level interfaces. You can have a look on the new project webpage at "http://martinhaefner.github.com/simppl/":http://martinhaefner.github.com/simppl/.
+Welcome to the simppl wiki. See [[ipc2]] for a fully C++ implemented message oriented middleware that does not need any external code generators in order to provide high-level interfaces. The only code generator you need is your C++ compiler. You can have a look on the new project webpage at "http://martinhaefner.github.com/simppl/":http://martinhaefner.github.com/simppl/.
+
+There is a nice image of me:
+!http://martinhaefner.github.com/simppl/me.jpg
